@@ -8,8 +8,9 @@
 ## Week 2
 - Create a skeleton intro
 - Create a Zotero folder for collecting literature and start adding to it
+- Make a plan/road map for using Binder
 
 ## Week 3
-- Work on Methods section
-- Make a plan/road map for using Binder
+- Work on Methods section (3-4 paragraphs)
 - Make outline of documentation for the code notebook
+- Look at Binder tutorial and add to the Binder Plan
