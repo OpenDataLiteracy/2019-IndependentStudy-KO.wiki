@@ -9,6 +9,7 @@ Create a Binder instance for repository located at https://github.com/OpenDataLi
 3. Build Binder repository on https://mybinder.org
 4. Configure Binder link to be an RStudio user interface (https://mybinder.readthedocs.io/en/latest/howto/user_interface.html)
 
+- Karl's tutorial using R with Binder https://kbroman.org/blog/2019/02/18/omg_binder/ 
 
 Configuration Files Needed:
 - install.R
