@@ -14,3 +14,8 @@
 - Work on Methods section (3-4 paragraphs)
 - Make outline of documentation for the code notebook
 - Look at Binder tutorial and add to the Binder Plan
+
+## Week 4
+- Make a issue for Documentation revisions, add 3-4 things to do for this week
+- Start editing code documentation
+- Work on Methods section (3-4 paragraphs)
