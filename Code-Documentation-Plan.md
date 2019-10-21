@@ -1,0 +1,15 @@
+# Needed Improvements for Code Notebook (https://github.com/OpenDataLiteracy/SPL-KO/blob/master/code/mapping_census.Rmd):
+- To increase ease of adaptation:
+  - API Key
+  - Remove WA specific variable names and replace with general
+  - Create easier variable for input of State, Year, and County for API
+  - Create a template or instructions for CSV file of branch locations also maybe make it an optional chunk of code incase they don't want that layer
+  - Replace the head function that isolates the census tracts that lie within Seattle. Maybe make it some type of optional variable they will need to find and input. Maybe add a website of census maps or something for reference.
+  - Replace hard coded integers with length(variable/table)
+  - Change the set view hard code variables to ones that are needed for input by user (code for initial zoom of map
+  - Check the Warning of mapview and see if it needs to be changed to leafem or if that is just a incompatibility version error
+  - Try to replace the zoom home button coordinates with the values in the branch table. Will probably involve a chunck of code that finds the mins and maxes of regions. Probably should make this an optional chunk of code.
+- Further changes requested from David:
+  - Add Maxs and mins for each branch to put averages in perspective
+  - Add a back end list of census tracts used in average calculations
+  - Maybe change the census tract shapes to ones that do not include the water (if there is time)
